@@ -17,3 +17,7 @@ This is a one-spot starting point for you to access them all conveniently. Pleas
 * [June 18, 2020](https://github.com/sujitkc/itpact/blob/master/itpact2/sessions/June01-2020/lecture-summary.doc)
 * [June 22, 2020](https://github.com/sujitkc/itpact/blob/master/itpact2/sessions/June22-2020/lecture-summary.doc)
 * [June 25, 2020](https://github.com/sujitkc/itpact/blob/master/itpact2/sessions/June01-2020/lecture-summary.doc)
+
+## Slides
+* [Abstraction](https://github.com/sujitkc/itpact/blob/master/itpact2/slides/abstraction/abstraction.pdf)
+* [Flowchart](https://github.com/sujitkc/itpact/blob/master/itpact2/slides/flowcharts/flowcharts.pdf)
